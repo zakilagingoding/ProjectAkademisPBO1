@@ -12,7 +12,7 @@ import akademis.MataKuliah; // Mengimpor class dari package akademis
 public class Main {
     public static void main(String[] args) {
         // 1. Memanggil dan membuat objek Mahasiswa
-        Mahasiswa mhs = new Mahasiswa("22100100", "Andi Pratama", 3.85, 4);
+        Mahasiswa mhs = new Mahasiswa("2410010265", "Muhammad Zaki", 3.85, 4);
         
         // 2. Memanggil dan membuat objek Mata Kuliah
         MataKuliah mk = new MataKuliah("INF-202", "Pemrograman Berorientasi Objek");
